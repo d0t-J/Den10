@@ -1,0 +1,56 @@
+{
+    "timestamp": "2026-04-26T19:47:23.5268405+05:00",
+    "model_state": {
+        "val": {
+            "precision": 0.831,
+            "recall": 0.855,
+            "mAP50": 0.855,
+            "mAP50_95": 0.553
+        },
+        "test": {
+            "precision": 0.859,
+            "recall": 0.854,
+            "mAP50": 0.876,
+            "mAP50_95": 0.574
+        }
+    },
+    "error_summary": {
+        "tp": 2156,
+        "fp": 361,
+        "fn": 181
+    },
+    "class_performance": {
+        "Incisor": {
+            "precision": 0.92,
+            "recall": 0.97
+        },
+        "Canine": {
+            "precision": 0.79,
+            "recall": 0.92
+        },
+        "Premolar": {
+            "precision": 0.84,
+            "recall": 0.95
+        },
+        "Molar": {
+            "precision": 0.95,
+            "recall": 0.97
+        },
+        "Filling": {
+            "precision": 0.45,
+            "recall": 0.44
+        }
+    },
+    "key_findings": [
+        "baseline_status=OPERATIONAL",
+        "strongest_class=Molar",
+        "principal_weakness=Filling",
+        "dataset_integrity.validation=PASS",
+        "dataset_integrity.test=PASS"
+    ],
+    "notes": [
+        "source_report=DEN10_BASELINE_SOLIDIFICATION",
+        "source_generated_date=2026-04-26",
+        "recommendation=SOLIDIFY BASELINE"
+    ]
+}

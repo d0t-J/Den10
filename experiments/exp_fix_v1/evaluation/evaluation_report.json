@@ -1,0 +1,512 @@
+{
+  "schema_version": "den10.eval.v1",
+  "metadata": {
+    "model_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\weights\\best.pt",
+    "data_config_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\configs\\dental.yaml",
+    "timestamp_utc": "2026-04-29T19:24:04.543341+00:00",
+    "splits": [
+      "test",
+      "val"
+    ]
+  },
+  "splits": {
+    "val": {
+      "split": "val",
+      "timestamp_utc": "2026-04-29T19:22:46.134202+00:00",
+      "preflight": {
+        "image_dir": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val",
+        "label_dir": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\labels\\val",
+        "images": 53,
+        "labels": 53,
+        "missing_label_files": [],
+        "orphan_label_files": [],
+        "empty_label_files": [],
+        "invalid_label_lines": {},
+        "out_of_range_classes": {},
+        "label_class_distribution": {
+          "0": 414,
+          "1": 208,
+          "2": 367,
+          "3": 485,
+          "4": 120
+        },
+        "issues": [],
+        "ready": true
+      },
+      "status": "ok",
+      "metrics": {
+        "metrics/precision(B)": 0.8586968697944493,
+        "metrics/recall(B)": 0.8566604360789574,
+        "metrics/mAP50(B)": 0.8776354739350436,
+        "metrics/mAP50-95(B)": 0.5643047987604666,
+        "fitness": 0.5643047987604666,
+        "precision": 0.8586968697944493,
+        "recall": 0.8566604360789574,
+        "map50": 0.8776354739350436,
+        "map50_95": 0.5643047987604666
+      },
+      "report_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\evaluation\\val_evaluation.json",
+      "total_images": 53,
+      "processed_images": 53,
+      "skipped_images": 0,
+      "artifact_index": [
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_108.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_109.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_110.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_113.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_114.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_118.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_123.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_124.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_138.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_153.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_154.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_17.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_184.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_189.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_2.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_201.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_218.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_222.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_224.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_234.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_248.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_25.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_250.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_256.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_265.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_266.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_28.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_282.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_283.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_288.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_289.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_296.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_298.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_303.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_308.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_317.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_332.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_335.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_336.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_337.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_340.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_345.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_35.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_36.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_37.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_42.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_52.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_53.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_64.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_74.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_84.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_94.png",
+          "audit_json": null,
+          "visualization": null
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\val\\train_95.png",
+          "audit_json": null,
+          "visualization": null
+        }
+      ],
+      "error_report_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\errors\\val_error_report.json",
+      "error_summary": {
+        "tp": 1414,
+        "fp": 48,
+        "fn": 180,
+        "images_evaluated": 53
+      }
+    },
+    "test": {
+      "split": "test",
+      "timestamp_utc": "2026-04-29T19:23:41.851376+00:00",
+      "preflight": {
+        "image_dir": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test",
+        "label_dir": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\labels\\test",
+        "images": 27,
+        "labels": 27,
+        "missing_label_files": [],
+        "orphan_label_files": [],
+        "empty_label_files": [],
+        "invalid_label_lines": {},
+        "out_of_range_classes": {},
+        "label_class_distribution": {
+          "0": 198,
+          "1": 99,
+          "2": 176,
+          "3": 223,
+          "4": 47
+        },
+        "issues": [],
+        "ready": true
+      },
+      "status": "ok",
+      "metrics": {
+        "metrics/precision(B)": 0.9133571490631374,
+        "metrics/recall(B)": 0.8621356854255724,
+        "metrics/mAP50(B)": 0.9023388190500267,
+        "metrics/mAP50-95(B)": 0.589936030145551,
+        "fitness": 0.589936030145551,
+        "precision": 0.9133571490631374,
+        "recall": 0.8621356854255724,
+        "map50": 0.9023388190500267,
+        "map50_95": 0.589936030145551
+      },
+      "report_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\evaluation\\test_evaluation.json",
+      "total_images": 27,
+      "processed_images": 27,
+      "skipped_images": 0,
+      "artifact_index": [
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_10.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_10_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_10_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_12.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_12_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_12_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_137.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_137_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_137_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_147.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_147_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_147_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_166.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_166_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_166_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_172.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_172_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_172_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_18.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_18_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_18_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_187.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_187_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_187_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_188.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_188_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_188_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_197.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_197_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_197_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_205.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_205_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_205_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_213.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_213_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_213_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_22.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_22_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_22_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_231.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_231_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_231_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_249.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_249_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_249_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_253.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_253_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_253_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_292.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_292_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_292_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_31.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_31_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_31_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_346.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_346_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_346_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_58.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_58_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_58_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_65.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_65_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_65_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_67.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_67_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_67_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_71.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_71_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_71_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_72.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_72_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_72_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_73.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_73_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_73_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_75.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_75_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_75_pred.png"
+        },
+        {
+          "image_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\data\\processed\\dataset\\images\\test\\train_91.png",
+          "audit_json": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\audits\\train_91_audit.json",
+          "visualization": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\visualizations\\train_91_pred.png"
+        }
+      ],
+      "error_report_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\errors\\test_error_report.json",
+      "error_summary": {
+        "tp": 661,
+        "fp": 20,
+        "fn": 82,
+        "images_evaluated": 27
+      }
+    }
+  }
+}

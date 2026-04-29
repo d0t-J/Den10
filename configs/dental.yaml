@@ -1,0 +1,13 @@
+# Dental project configuration
+path: data/processed/dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+    0: Incisor
+    1: Canine
+    2: Premolar
+    3: Molar
+    4: Filling

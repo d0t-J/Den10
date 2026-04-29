@@ -1,0 +1,117 @@
+{
+    "report_name": "DEN10_BASELINE_SOLIDIFICATION",
+    "generated_date": "2026-04-26",
+    "baseline_status": "OPERATIONAL",
+    "summary": "Den10 baseline is operational and consistent across validation and test splits, with clean dataset preflight checks and stable aggregate detection quality. Tooth classes are generally reliable, led by Molar and Incisor. Premolar and Canine are usable but show moderate precision loss. Filling remains the principal weakness, with materially lower precision/recall and the largest share of class-specific errors.",
+    "overall_metrics": {
+        "validation": {
+            "precision": 0.831,
+            "recall": 0.855,
+            "mAP50": 0.855,
+            "mAP50_95": 0.553
+        },
+        "test": {
+            "precision": 0.859,
+            "recall": 0.854,
+            "mAP50": 0.876,
+            "mAP50_95": 0.574
+        }
+    },
+    "error_state": {
+        "combined": {
+            "true_positives": 2156,
+            "false_positives": 361,
+            "false_negatives": 181,
+            "mean_matched_iou": 0.84
+        },
+        "validation": {
+            "true_positives": 1463,
+            "false_positives": 243,
+            "false_negatives": 131
+        },
+        "test": {
+            "true_positives": 693,
+            "false_positives": 118,
+            "false_negatives": 50
+        }
+    },
+    "class_performance": {
+        "Molar": {
+            "precision": 0.95,
+            "recall": 0.97,
+            "status": "strongest",
+            "tp": 420,
+            "fp": 22,
+            "fn": 11
+        },
+        "Incisor": {
+            "precision": 0.92,
+            "recall": 0.97,
+            "status": "very_strong",
+            "tp": 380,
+            "fp": 32,
+            "fn": 12
+        },
+        "Premolar": {
+            "precision": 0.84,
+            "recall": 0.95,
+            "status": "good_recall_moderate_precision",
+            "tp": 650,
+            "fp": 120,
+            "fn": 35
+        },
+        "Canine": {
+            "precision": 0.79,
+            "recall": 0.92,
+            "status": "adequate_recall_weaker_precision",
+            "tp": 310,
+            "fp": 80,
+            "fn": 28
+        },
+        "Filling": {
+            "precision": 0.45,
+            "recall": 0.44,
+            "status": "principal_weakness",
+            "tp": 396,
+            "fp": 107,
+            "fn": 95,
+            "note": "Highest total error burden (FP+FN); consistent low-confidence pattern in per-image audits"
+        }
+    },
+    "dataset_integrity": {
+        "validation": "PASS",
+        "test": "PASS",
+        "checks": [
+            "No missing labels",
+            "No invalid label format lines",
+            "No out-of-range class indices",
+            "Coordinate space and image dimensions consistent"
+        ]
+    },
+    "solidification_actions": {
+        "keep_unchanged": [
+            "Current inference pipeline (YOLO model, no retraining)",
+            "Structuring logic (bbox normalization, metadata preservation)",
+            "Reasoning pipeline (per-image analysis)",
+            "Evaluation pipeline (IoU 0.5 matcher, split-level metrics)"
+        ],
+        "maintain_artifacts": [
+            "Split-level evaluation reports (val_evaluation.json, test_evaluation.json)",
+            "Split-level error reports with matcher output (val_error_report.json, test_error_report.json)",
+            "Per-image audits with full confidence/geometry preservation"
+        ],
+        "implement": [
+            "Class-wise TP/FP/FN trend tracking over time",
+            "Filling performance as primary risk indicator",
+            "Consistent baseline artifact retention for future comparison"
+        ]
+    },
+    "next_steps": [
+        "Establish baseline trend tracking: log class-wise TP/FP/FN at each evaluation run",
+        "Create Filling risk dashboard: monitor Filling precision/recall as primary failure mode",
+        "Document known limitations: include Filling weakness in downstream reporting",
+        "Preserve all pipeline artifacts: ensure eval reports, error reports, and audits retained",
+        "Prepare for future enhancement: treat any Filling improvements as explicit optimization work"
+    ],
+    "recommendation": "SOLIDIFY BASELINE: Keep pipeline unchanged; implement trend tracking and class-wise monitoring to establish confidence in this operational state before any future modifications."
+}

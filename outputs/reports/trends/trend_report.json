@@ -1,0 +1,252 @@
+{
+    "timestamp_utc": "2026-04-26T16:05:27.712514+00:00",
+    "baseline_metrics": {
+        "model_state": {
+            "val": {
+                "precision": 0.831,
+                "recall": 0.855,
+                "mAP50": 0.855,
+                "mAP50_95": 0.553
+            },
+            "test": {
+                "precision": 0.859,
+                "recall": 0.854,
+                "mAP50": 0.876,
+                "mAP50_95": 0.574
+            }
+        },
+        "error_summary": {
+            "tp": 2156,
+            "fp": 361,
+            "fn": 181
+        },
+        "class_performance": {
+            "Incisor": {
+                "precision": 0.92,
+                "recall": 0.97
+            },
+            "Canine": {
+                "precision": 0.79,
+                "recall": 0.92
+            },
+            "Premolar": {
+                "precision": 0.84,
+                "recall": 0.95
+            },
+            "Molar": {
+                "precision": 0.95,
+                "recall": 0.97
+            },
+            "Filling": {
+                "precision": 0.45,
+                "recall": 0.44
+            }
+        }
+    },
+    "current_metrics": {
+        "model_state": {
+            "val": {
+                "precision": 0.831,
+                "recall": 0.855,
+                "mAP50": 0.855,
+                "mAP50_95": 0.553
+            },
+            "test": {
+                "precision": 0.859,
+                "recall": 0.854,
+                "mAP50": 0.876,
+                "mAP50_95": 0.574
+            }
+        },
+        "error_summary": {
+            "tp": 2156,
+            "fp": 361,
+            "fn": 181
+        },
+        "class_performance": {
+            "Incisor": {
+                "precision": 0.92,
+                "recall": 0.97
+            },
+            "Canine": {
+                "precision": 0.79,
+                "recall": 0.92
+            },
+            "Premolar": {
+                "precision": 0.84,
+                "recall": 0.95
+            },
+            "Molar": {
+                "precision": 0.95,
+                "recall": 0.97
+            },
+            "Filling": {
+                "precision": 0.45,
+                "recall": 0.44
+            }
+        }
+    },
+    "deltas": {
+        "model_state": {
+            "val": {
+                "precision": {
+                    "baseline": 0.831,
+                    "current": 0.831,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.855,
+                    "current": 0.855,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "mAP50": {
+                    "baseline": 0.855,
+                    "current": 0.855,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "mAP50_95": {
+                    "baseline": 0.553,
+                    "current": 0.553,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            },
+            "test": {
+                "precision": {
+                    "baseline": 0.859,
+                    "current": 0.859,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.854,
+                    "current": 0.854,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "mAP50": {
+                    "baseline": 0.876,
+                    "current": 0.876,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "mAP50_95": {
+                    "baseline": 0.574,
+                    "current": 0.574,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            }
+        },
+        "error_summary": {
+            "tp": {
+                "baseline": 2156,
+                "current": 2156,
+                "delta_absolute": 0,
+                "delta_percent": 0.0
+            },
+            "fp": {
+                "baseline": 361,
+                "current": 361,
+                "delta_absolute": 0,
+                "delta_percent": 0.0
+            },
+            "fn": {
+                "baseline": 181,
+                "current": 181,
+                "delta_absolute": 0,
+                "delta_percent": 0.0
+            }
+        },
+        "class_performance": {
+            "Incisor": {
+                "precision": {
+                    "baseline": 0.92,
+                    "current": 0.92,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.97,
+                    "current": 0.97,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            },
+            "Canine": {
+                "precision": {
+                    "baseline": 0.79,
+                    "current": 0.79,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.92,
+                    "current": 0.92,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            },
+            "Premolar": {
+                "precision": {
+                    "baseline": 0.84,
+                    "current": 0.84,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.95,
+                    "current": 0.95,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            },
+            "Molar": {
+                "precision": {
+                    "baseline": 0.95,
+                    "current": 0.95,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.97,
+                    "current": 0.97,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            },
+            "Filling": {
+                "precision": {
+                    "baseline": 0.45,
+                    "current": 0.45,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                },
+                "recall": {
+                    "baseline": 0.44,
+                    "current": 0.44,
+                    "delta_absolute": 0.0,
+                    "delta_percent": 0.0
+                }
+            }
+        }
+    },
+    "notes": [
+        "val.precision unchanged (+0.000000)",
+        "val.recall unchanged (+0.000000)",
+        "val.mAP50 unchanged (+0.000000)",
+        "val.mAP50_95 unchanged (+0.000000)",
+        "test.precision unchanged (+0.000000)",
+        "test.recall unchanged (+0.000000)",
+        "test.mAP50 unchanged (+0.000000)",
+        "test.mAP50_95 unchanged (+0.000000)",
+        "error_summary.tp unchanged (+0)",
+        "error_summary.fp unchanged (+0)",
+        "error_summary.fn unchanged (+0)",
+        "Filling.precision unchanged (+0.000000)",
+        "Filling.recall unchanged (+0.000000)"
+    ]
+}

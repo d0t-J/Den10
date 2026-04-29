@@ -1,0 +1,83 @@
+{
+    "schema_version": "den10.eval.errors.v1",
+    "timestamp_utc": "2026-04-26T08:24:49.102158+00:00",
+    "model_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\runs\\detect\\train\\weights\\best.pt",
+    "data_config_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\configs\\dental.yaml",
+    "split": "test",
+    "iou_threshold": 0.5,
+    "images_evaluated": 27,
+    "tp": 693,
+    "fp": 118,
+    "fn": 50,
+    "per_class": {
+        "Molar": {
+            "tp": 217,
+            "fp": 15,
+            "fn": 6
+        },
+        "Incisor": {
+            "tp": 192,
+            "fp": 19,
+            "fn": 6
+        },
+        "Premolar": {
+            "tp": 167,
+            "fp": 24,
+            "fn": 9
+        },
+        "Canine": {
+            "tp": 92,
+            "fp": 24,
+            "fn": 7
+        },
+        "Filling": {
+            "tp": 25,
+            "fp": 36,
+            "fn": 22
+        }
+    },
+    "class_confusion": {
+        "Canine": {
+            "Incisor": 4,
+            "Canine": 92,
+            "Premolar": 3
+        },
+        "Molar": {
+            "Molar": 217,
+            "Premolar": 3
+        },
+        "Premolar": {
+            "Premolar": 167,
+            "Canine": 5,
+            "Molar": 1
+        },
+        "Incisor": {
+            "Incisor": 192,
+            "Canine": 3
+        },
+        "Filling": {
+            "Filling": 25,
+            "Premolar": 1,
+            "Molar": 2
+        }
+    },
+    "matched_iou_stats": {
+        "count": 715,
+        "min": 0.5008954755260844,
+        "max": 0.9764638485145704,
+        "mean": 0.8377827405679928
+    },
+    "matched_confidence_stats": {
+        "count": 715,
+        "min": 0.2516619563102722,
+        "max": 0.9906154870986938,
+        "mean": 0.8121986602152977
+    },
+    "unmatched_confidence_stats": {
+        "count": 96,
+        "min": 0.2530410885810852,
+        "max": 0.9382425546646118,
+        "mean": 0.48382718705882627
+    },
+    "images_with_invalid_labels": []
+}

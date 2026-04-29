@@ -1,0 +1,97 @@
+# Den10 Baseline Quick Reference
+
+**Status:** ✓ OPERATIONAL  
+**Date:** 2026-04-26  
+**Artifact:** DEN10_BASELINE_SOLIDIFICATION.md | DEN10_BASELINE_METRICS.json
+
+---
+
+## 30-Second Summary
+
+Den10 is a **stable, usable baseline** for tooth detection:
+- **Strong:** Molar & Incisor (~0.95–0.97 precision/recall)
+- **Good:** Premolar & Canine (0.79–0.95 performance)
+- **Weak:** Filling (~0.45 precision/recall) — known limitation
+- **Action:** Keep pipeline unchanged; track trends + monitor Filling
+
+---
+
+## Split Comparison
+
+| Metric | Val | Test |
+|--------|-----|------|
+| Precision | 0.831 | 0.859 |
+| Recall | 0.855 | 0.854 |
+| mAP50 | 0.855 | 0.876 |
+| Dataset Integrity | ✓ PASS | ✓ PASS |
+
+---
+
+## Error Budget (Combined)
+
+| Stat | Count |
+|------|-------|
+| True Positives | 2,156 |
+| False Positives | 361 (9.5%) |
+| False Negatives | 181 (7.8%) |
+| Mean IoU (matches) | 0.84 |
+
+---
+
+## Class Strengths
+
+```
+Molar    ████████████████████░ 0.95 P  0.97 R  ← Strongest
+Incisor  ███████████████████░░ 0.92 P  0.97 R  ← Very Strong
+Premolar ██████████████░░░░░░ 0.84 P  0.95 R  ← Good Recall
+Canine   ██████████░░░░░░░░░░ 0.79 P  0.92 R  ← Adequate
+Filling  █████░░░░░░░░░░░░░░░ 0.45 P  0.44 R  ← ⚠ Weakness
+```
+
+---
+
+## Known Limitations
+
+**Filling (Principal Risk)**
+- Lowest precision/recall of all classes
+- Highest combined error burden (FP+FN)
+- Per-image audits confirm consistent low-confidence pattern
+- **Recommendation:** Track as baseline risk indicator; treat improvements as future optimization
+
+---
+
+## What's NOT Changing
+
+✗ Model weights  
+✗ Inference logic  
+✗ Box format / coordinate space  
+✗ Dataset labels / class definitions  
+✗ IoU 0.5 matching strategy
+
+---
+
+## What IS Being Done
+
+✓ Baseline artifact retention (eval reports, error reports, audits)  
+✓ Trend tracking (TP/FP/FN logging per class)  
+✓ Filling risk dashboard setup  
+✓ Documentation of known limitations  
+
+---
+
+## Decision Rule
+
+**For any change or question about this baseline:**
+1. Does it modify inference / structuring / reasoning / evaluation logic? → **NO** (keep baseline frozen)
+2. Does it extract / log / visualize existing artifacts? → **YES** (implement immediately)
+3. Is it optimizing Filling or other class performance? → **Explicit enhancement work** (track separately from baseline)
+
+---
+
+## References
+
+- Full report: `outputs/reports/DEN10_BASELINE_SOLIDIFICATION.md`
+- Metrics JSON: `outputs/reports/DEN10_BASELINE_METRICS.json`
+- Split reports: `outputs/reports/evaluation/{val,test}_evaluation.json`
+- Error reports: `outputs/reports/evaluation/{val,test}_error_report.json`
+- Sample audits: `outputs/reports/train_{10,108,172}_audit.json`

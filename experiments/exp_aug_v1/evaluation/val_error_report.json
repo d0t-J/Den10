@@ -1,0 +1,84 @@
+{
+    "schema_version": "den10.eval.errors.v1",
+    "timestamp_utc": "2026-04-26T08:24:24.238149+00:00",
+    "model_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\runs\\detect\\train\\weights\\best.pt",
+    "data_config_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\configs\\dental.yaml",
+    "split": "val",
+    "iou_threshold": 0.5,
+    "images_evaluated": 53,
+    "tp": 1463,
+    "fp": 243,
+    "fn": 131,
+    "per_class": {
+        "Incisor": {
+            "tp": 399,
+            "fp": 33,
+            "fn": 15
+        },
+        "Molar": {
+            "tp": 477,
+            "fp": 27,
+            "fn": 8
+        },
+        "Premolar": {
+            "tp": 349,
+            "fp": 77,
+            "fn": 18
+        },
+        "Filling": {
+            "tp": 49,
+            "fp": 55,
+            "fn": 71
+        },
+        "Canine": {
+            "tp": 189,
+            "fp": 51,
+            "fn": 19
+        }
+    },
+    "class_confusion": {
+        "Molar": {
+            "Molar": 477,
+            "Premolar": 2
+        },
+        "Canine": {
+            "Premolar": 12,
+            "Canine": 189,
+            "Incisor": 4
+        },
+        "Incisor": {
+            "Incisor": 399,
+            "Canine": 12
+        },
+        "Premolar": {
+            "Premolar": 349,
+            "Canine": 7,
+            "Molar": 2
+        },
+        "Filling": {
+            "Filling": 49,
+            "Molar": 1,
+            "Canine": 1,
+            "Premolar": 1
+        }
+    },
+    "matched_iou_stats": {
+        "count": 1505,
+        "min": 0.5005009459188805,
+        "max": 0.991844699234396,
+        "mean": 0.8373779475961894
+    },
+    "matched_confidence_stats": {
+        "count": 1505,
+        "min": 0.25208455324172974,
+        "max": 0.9931759238243103,
+        "mean": 0.8047002494335175
+    },
+    "unmatched_confidence_stats": {
+        "count": 201,
+        "min": 0.25093111395835876,
+        "max": 0.9677773714065552,
+        "mean": 0.4799612278665476
+    },
+    "images_with_invalid_labels": []
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": "den10.eval.errors.v1",
+  "timestamp_utc": "2026-04-29T19:23:41.851376+00:00",
+  "model_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\experiments\\exp_fix_v1\\weights\\best.pt",
+  "data_config_path": "D:\\W\\CS_P\\Dx32\\~Working\\~P\\configs\\dental.yaml",
+  "split": "test",
+  "iou_threshold": 0.5,
+  "images_evaluated": 27,
+  "tp": 661,
+  "fp": 20,
+  "fn": 82,
+  "per_class": {
+    "Molar": {
+      "tp": 215,
+      "fp": 4,
+      "fn": 8
+    },
+    "Canine": {
+      "tp": 91,
+      "fp": 4,
+      "fn": 8
+    },
+    "Incisor": {
+      "tp": 183,
+      "fp": 3,
+      "fn": 15
+    },
+    "Premolar": {
+      "tp": 153,
+      "fp": 3,
+      "fn": 23
+    },
+    "Filling": {
+      "tp": 19,
+      "fp": 6,
+      "fn": 28
+    }
+  },
+  "class_confusion": {
+    "Molar": {
+      "Molar": 215,
+      "Premolar": 1
+    },
+    "Canine": {
+      "Canine": 91,
+      "Premolar": 1
+    },
+    "Premolar": {
+      "Premolar": 153,
+      "Molar": 2
+    },
+    "Incisor": {
+      "Incisor": 183,
+      "Canine": 2
+    },
+    "Filling": {
+      "Filling": 19
+    }
+  },
+  "matched_iou_stats": {
+    "count": 667,
+    "min": 0.5002149882333872,
+    "max": 0.9768850277476607,
+    "mean": 0.8383500243605745
+  },
+  "matched_confidence_stats": {
+    "count": 667,
+    "min": 0.31420665979385376,
+    "max": 0.985103189945221,
+    "mean": 0.8654011398151717
+  },
+  "unmatched_confidence_stats": {
+    "count": 14,
+    "min": 0.32909631729125977,
+    "max": 0.9191707968711853,
+    "mean": 0.6642580543245588
+  },
+  "images_with_invalid_labels": []
+}
